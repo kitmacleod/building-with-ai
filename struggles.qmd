@@ -1,0 +1,39 @@
+---
+title: "When the AI struggles"
+description: "Free and basic assistants need more help from you, and any assistant can get stuck. Judge it by what it does, not by its name."
+---
+
+## Signs of trouble
+
+- It repeats a fix that has already failed.
+- It forgets something you agreed earlier.
+- It changes parts you didn't ask it to touch.
+- It says "this now works" without having run anything.
+
+## What to do
+
+1. **Stop asking for fixes.** Go back to the last version that worked.
+2. **Start a new chat.** Paste in that version and three lines: what it should do, what it does instead and what you have tried.
+3. **Ask for the cause first.** "Explain what you think is wrong. Don't change anything yet."
+4. **Take one small step at a time**, and check each one before the next.
+
+If that fails twice, make the task smaller, try a different assistant or ask a person. The task may simply be too hard for that assistant.
+
+## How much help to give
+
+| | A stronger assistant | A basic assistant |
+|---|---|---|
+| **Asking** | Give the goal and what "finished" means | Ask for one small step |
+| **Planning** | Ask for a plan and review it | Use the [Plan prompt](prompts.qmd#plan) |
+| **Background** | Point it to your files | Paste in the relevant part and an example |
+| **Checking** | Ask it to test, then check the main results | Check after every step |
+
+::: {.check}
+**You check.** With any assistant, however good, compare the result with something you already know.
+:::
+
+## Saving instructions for next time
+
+Many assistants let you save instructions that they will reuse. These are sometimes called skills. You don't need any to begin with.
+
+Add one when the AI keeps getting the same thing wrong about *your* work, such as your units, site names or the code you use for missing data. Skip general advice like "write good code". Newer assistants need it less, and long instructions can get in the way.

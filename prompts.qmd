@@ -1,0 +1,98 @@
+---
+title: "Prompts to copy"
+description: "Four requests that work in any AI assistant. Copy one, fill in the gaps and send it."
+---
+
+They do most good with a basic or free assistant. A stronger one may do some of this without being asked, but it can't do the yellow parts.
+
+## Plan
+
+*Before any code is written.*
+
+::: {.prompt}
+```default
+Help me plan a small tool. Don't write any code yet.
+
+What I want to do:
+The file I have (column names, units, a few example rows):
+What the tool should show me:
+An answer I already know is right:
+
+Ask me about anything that isn't clear, one question at a time. Then give me a short plan in plain English, and list what you are assuming about dates, units and missing values.
+```
+:::
+
+::: {.check}
+**You check.** Are the assumptions true of your data?
+:::
+
+## Review
+
+*When you have code. Start a new chat, so the AI looks at it afresh.*
+
+::: {.prompt}
+```default
+Review this code. I am a researcher, not a programmer. Don't change anything yet.
+
+What it is meant to do:
+The data it uses:
+
+1. Explain in plain English what it really does, step by step.
+2. Tell me where that differs from what it is meant to do.
+3. Look for mistakes that would give a wrong answer without an error: units, dates, blanks, duplicates and lost rows.
+4. Look for passwords, personal data, and anything that deletes or sends files.
+
+List what you find, most serious first, and tell me how I can confirm each one. Say what you couldn't check. If you find nothing serious, say so.
+```
+:::
+
+::: {.check}
+**You check.** Confirm the most serious problem yourself before you accept a fix. AI reviews can miss real problems and report false ones.
+:::
+
+## Test
+
+*When you have a result.*
+
+::: {.prompt}
+```default
+Help me test whether this result is right. Assume there may be a mistake.
+
+What I calculated:
+The result:
+A value I already know or can look up:
+
+1. Suggest three checks I can do without relying on this code.
+2. Count the rows at the start, after each step and at the end, and explain any change.
+3. Try a blank value, a very large value and an empty file.
+4. Tell me clearly what you ran and what you only expect to be true.
+
+If you can't run code here, tell me what to do instead.
+```
+:::
+
+::: {.check}
+**You check.** Do at least one of the checks outside the AI. Do the size, direction and pattern make sense in your field?
+:::
+
+## Get ready to share
+
+*Before anyone else uses it.*
+
+::: {.prompt}
+```default
+Help me get this ready to share with:
+
+1. Write one page of instructions: what it does, how to use it, where the data came from, what it can't do and who to contact.
+2. List every file I would be sharing. Point out any data, passwords or personal details.
+3. Tell me how to test it on a computer that has never run it.
+4. Draft one sentence on how AI was used, for me to correct.
+5. Tell me what an expert should look at first.
+
+Don't publish, upload or send anything.
+```
+:::
+
+::: {.check}
+**You check.** Do you have the right to share the data and the code? See [Before you share it](share.qmd).
+:::

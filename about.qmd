@@ -1,0 +1,22 @@
+---
+title: "About this guide"
+description: "A practical starting point for researchers in any field. It isn't a programming course, a review of AI products or a replacement for your organisation's rules."
+---
+
+## How far to trust it
+
+This is a first draft. Kit Macleod set the direction, and Claude helped to plan, write and build it. **It hasn't yet been tested with readers.** The timings are estimates, the prompts haven't been compared across assistants, and the setup steps for chat assistants and GitHub need trying out on a fresh computer.
+
+AI products change quickly, so this guide avoids detailed instructions for any one of them.
+
+## Tell us what didn't work
+
+[Open an issue on GitHub](https://github.com/kitmacleod/building-with-ai/issues) if you have an account. If not, tell the person who sent you here. The most useful thing to report is the step where you stopped.
+
+## Read more
+
+- [Responsible use of AI in research software](https://www.software.ac.uk/guide/responsible-use-ai-research-software), from the Software Sustainability Institute, covers the risks, testing and how to say you used AI.
+- [Ten Simple Rules for AI-Assisted Coding in Science](https://arxiv.org/abs/2510.22254), by Eric Bridgeford and others, is for people writing scientific code that will be reused.
+- [The new rules of context engineering](https://claude.com/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models), from Anthropic, explains why newer AI needs shorter instructions. It is written for developers.
+
+The typeface is [Atkinson Hyperlegible Next](https://github.com/googlefonts/atkinson-hyperlegible-next), designed to be easy to read.

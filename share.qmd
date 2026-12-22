@@ -1,0 +1,43 @@
+---
+title: "Before you share it"
+description: "Once other people use your tool, they rely on checks they can't see. Do these first."
+---
+
+## My team
+
+*People you could name will use it.*
+
+- **Write instructions.** Say what it does, how to use it, where the data came from and what it can't do.
+- **Keep a history of changes**, so you can go back when something breaks. [GitHub](github.qmd) is the usual way.
+- **Say who looks after it**, and what happens when that person leaves.
+- **Say how AI was used.** One sentence is enough.
+
+::: {.check}
+**You check.** Ask a colleague to use it from your instructions alone, while you watch and say nothing. Then ask them to check one result their own way.
+:::
+
+## The public
+
+*Anyone can open it or download it.* Do everything for a team, and then the following.
+
+**If you are publishing code or data**, for example with a paper:
+
+- Confirm that you have the right to publish all of it, and choose a licence.
+- Look for personal details, passwords and private file locations, including in older versions.
+- Record the exact version you used for the published results.
+- Ask someone to repeat your main result on a different computer.
+
+**If you are putting a tool online**, talk to a software engineer before launch. They will need to look at:
+
+- security, especially if people log in, upload files or type in information
+- privacy and data protection
+- accessibility, so that disabled people can use it
+- where it will run, what it will cost and who will fix it
+
+### What to bring to an engineer
+
+One page is enough: who it is for, what they need to do, what data it uses, what happens if it is wrong, and how many people might use it. Bring your working version too. It shows what you need better than a description, even if they rebuild it.
+
+::: {.check}
+**You check.** If nobody has agreed to look after it, don't launch it yet.
+:::

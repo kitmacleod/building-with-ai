@@ -1,0 +1,42 @@
+---
+title: "Build a small tool with AI, and check that it works"
+description: "For researchers who don't write software for a living. Turn a task, such as tidying a file or exploring some data, into a small working tool, using the AI assistant you already have."
+---
+
+[Make your first tool](first-tool.qmd){.start}
+
+It takes about 45 minutes. There is nothing to install.
+
+::: {.check}
+**Yellow means you check.** AI can write the code, but it can't know whether the answer is right for your research. Wherever you see yellow, there is something to do yourself.
+:::
+
+## Who will use it?
+
+Your purpose decides how much care is needed. Your coding experience doesn't.
+
+::: {.purposes}
+Just me
+:   A chart, or something that tidies a file. Check the answer and keep a note of what you did. [Make your first tool](first-tool.qmd).
+
+My team
+:   People you could name. Add clear instructions, a history of changes and a colleague's check. [What to add for a team](share.qmd#my-team).
+
+The public
+:   Anyone can open it or download it, including code published with a paper. Get it reviewed before release. [What to add for the public](share.qmd#the-public).
+:::
+
+If the purpose changes, come back and check again. Many tools start as "just me" and spread.
+
+::: {.stop}
+**Get advice before you build, whoever it is for, if:**
+
+- the data is personal, confidential or shared with you under an agreement
+- a mistake could harm someone, cost money, or affect a public service or an important decision
+
+[Is my data safe to use?](data.qmd)
+:::
+
+## Do you need to build anything?
+
+Often not. If a spreadsheet, an existing tool or a colleague's script already does the job, use that. Build when you repeat the same fiddly task, or when nothing available fits.

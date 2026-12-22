@@ -1,0 +1,31 @@
+---
+title: "See a finished example"
+description: "This tool does the practice task from Make your first tool. It also shows how a believable answer can be wrong."
+---
+
+It reads daily river flows and gives the mean for each year. The data is made up, and 43 of the 1,095 days are blank.
+
+::: {.check}
+**You check.** Look at the mean for 2022. Then tick **Make the mistake** and look again.
+:::
+
+```{=html}
+<iframe class="tool" src="example/flow-tool.html#demo" title="River flow tool with practice data"></iframe>
+```
+
+## What went wrong
+
+A gauge failed for most of a wet spell in early 2022, leaving 40 blank days that year. If the code reads each blank as zero, the mean falls from **5.28** to **4.70** m³/s, about 11% too low.
+
+Nothing crashes. There is no error message, and 4.70 is a perfectly reasonable river flow. You would find it only by asking what happened to the blanks, or by comparing with an answer you already trust.
+
+The correct figure has a limit too. The missing days were probably wetter than average, so 5.28 may still be lower than the true mean. Deciding whether that matters takes knowledge of rivers, not code.
+
+## Take a copy
+
+- [Download the tool](example/flow-tool.html){download="flow-tool.html"}, then double-click it. It works without an internet connection.
+- [Download the practice data](example/sample-flow.csv){download="sample-flow.csv"}.
+
+Your own file will work if it has columns named `date` (like 2021-01-31) and `flow_m3s`. The tool reads it in your browser and doesn't send it anywhere.
+
+Claude wrote this example. Its yearly figures were tested against a separate calculation.

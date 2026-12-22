@@ -1,0 +1,44 @@
+---
+title: "Do I need GitHub?"
+description: "Not for your first tool. It becomes useful when you want to undo changes safely or work with other people."
+---
+
+GitHub is a website that stores your project and every saved version of it. Use it when:
+
+- you would be upset to lose the working version
+- someone else will use or change the tool
+- you will publish the code
+
+Until then, dated copies of your folder are fine.
+
+## Three words to know
+
+- **Repository:** your project folder, with its history.
+- **Commit:** a saved version, with a short note saying what changed.
+- **Push:** send your saved versions to GitHub.
+
+## Set it up
+
+*About 40 minutes, once. Ask first whether your organisation has its own GitHub area you should use.*
+
+1. Create an account at [github.com](https://github.com) and turn on two-factor authentication. This asks for a code as well as your password.
+2. Install [GitHub Desktop](https://desktop.github.com) and sign in. It gives you buttons instead of typed commands.
+3. Choose **File**, then **New repository**. Give it a name and create it.
+4. Choose **Publish repository**. Keep **Keep this code private** ticked.
+5. Copy your tool and your note into the new folder. Leave the data out unless you are sure it can be stored there.
+
+## Each time you reach something that works
+
+1. Open GitHub Desktop. It lists what has changed.
+2. Write a few words about the change, and commit.
+3. Push.
+
+::: {.check}
+**You check.** Look down the list of changed files before every commit. Is there any data, password or file you didn't expect?
+:::
+
+::: {.stop}
+**If you push a password or access key by mistake, cancel it straight away** with whoever issued it. Deleting the file isn't enough, because the old version stays in the history. If it was personal data, tell your data protection team.
+:::
+
+Making a repository public also shows its whole history. Read [Before you share it](share.qmd) first.

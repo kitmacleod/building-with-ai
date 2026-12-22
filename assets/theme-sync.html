@@ -1,0 +1,16 @@
+<script>
+// Keep the embedded example the same height and colour mode as the page.
+document.querySelectorAll('iframe.tool').forEach(function (frame) {
+  function sync() {
+    var doc = frame.contentDocument;
+    if (!doc || !doc.body) return;
+    doc.documentElement.dataset.theme = document.body.classList.contains('quarto-dark') ? 'dark' : 'light';
+    frame.style.height = doc.body.scrollHeight + 6 + 'px';
+  }
+  function ready() { sync(); new ResizeObserver(sync).observe(frame.contentDocument.body); }
+  frame.addEventListener('load', ready);
+  if (frame.contentDocument && frame.contentDocument.readyState === 'complete' && frame.contentDocument.getElementById('rows')) ready();
+  new MutationObserver(sync).observe(document.body, { attributes: true, attributeFilter: ['class'] });
+  window.addEventListener('resize', sync);
+});
+</script>

@@ -1,0 +1,52 @@
+---
+title: "Words explained"
+description: "Terms you may meet in this guide, or in replies from an AI assistant."
+---
+
+Agent
+:   An AI assistant that can do things as well as talk, such as opening files and running code. Also called a coding agent.
+
+Commit
+:   A saved version of your project, with a note saying what changed.
+
+CSV
+:   A simple file for tables. Any spreadsheet program can open it.
+
+Dependency or library
+:   Code written by someone else that your tool needs. Each one is something more to install and keep up to date.
+
+GitHub
+:   A website that stores projects and their history. See [Do I need GitHub?](github.qmd)
+
+HTML file
+:   A file that opens in a web browser. It can hold a whole small tool.
+
+Licence
+:   The terms that say what other people may do with your code or data.
+
+Model
+:   The AI behind an assistant. One product may offer several, and some are stronger than others.
+
+Open source
+:   Code that anyone may read, use and change, under a licence.
+
+Prompt
+:   What you type to an AI assistant.
+
+README
+:   The instructions that come with a project. People read it first.
+
+Repository
+:   A project folder with its history, often stored on GitHub. Also called a repo.
+
+Script
+:   A short program that does one job, often written in Python or R.
+
+Skill
+:   Saved instructions that an AI assistant can reuse.
+
+Terminal or command line
+:   A window where you type commands instead of clicking. You don't need it for your first tool.
+
+Test
+:   A check that a tool gives the right answer. It can be a person comparing numbers, or code that does it automatically.

@@ -1,0 +1,6 @@
+---
+title: "What has changed"
+description: "The newest changes come first."
+---
+
+{{< include CHANGELOG.md >}}

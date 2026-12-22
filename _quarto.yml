@@ -1,0 +1,67 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+  resources:
+    - example/flow-tool.html
+    - example/sample-flow.csv
+    - assets/fonts
+
+website:
+  title: "Building with AI"
+  description: "A guide for researchers who want to build small tools with AI and check that they work."
+  site-url: https://kitmacleod.github.io/building-with-ai
+  repo-url: https://github.com/kitmacleod/building-with-ai
+  favicon: assets/favicon.svg
+  page-navigation: true
+  search: true
+  sidebar:
+    style: floating
+    collapse-level: 2
+    contents:
+      - href: index.qmd
+        text: Start here
+      - section: "Make something"
+        contents:
+          - href: data.qmd
+            text: Is my data safe to use?
+          - href: first-tool.qmd
+            text: Make your first tool
+          - href: example.qmd
+            text: See a finished example
+          - href: share.qmd
+            text: Before you share it
+      - section: "Get help"
+        contents:
+          - href: prompts.qmd
+            text: Prompts to copy
+          - href: struggles.qmd
+            text: When the AI struggles
+          - href: github.qmd
+            text: Do I need GitHub?
+          - href: words.qmd
+            text: Words explained
+      - section: "About"
+        contents:
+          - href: about.qmd
+            text: About this guide
+          - href: changes.qmd
+            text: What has changed
+  page-footer:
+    left: "Draft 0.1. Not yet tested with readers."
+    right: "[Suggest a change](https://github.com/kitmacleod/building-with-ai/issues)"
+
+format:
+  html:
+    lang: en-GB
+    respect-user-color-scheme: true
+    theme:
+      light: [assets/light.scss, assets/site.scss]
+      dark: [assets/dark.scss, assets/site.scss]
+    css: assets/fonts.css
+    toc: false
+    code-copy: true
+    code-overflow: wrap
+    anchor-sections: true
+    include-after-body: assets/theme-sync.html

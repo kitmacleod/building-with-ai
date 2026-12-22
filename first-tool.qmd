@@ -1,0 +1,109 @@
+---
+title: "Make your first tool"
+description: "You will make a page that opens in your web browser, reads a data file and shows a result you have checked. Allow about 45 minutes."
+---
+
+You need a computer, an AI assistant and one small data file. You don't need to know how to code.
+
+## 1. Pick a small task
+
+Choose something with one file going in and one answer coming out. Check that [your data is safe to use](data.qmd).
+
+No task in mind? Use our [practice file](example/sample-flow.csv){download="sample-flow.csv"}. It holds three years of made-up daily river flows, and some days are blank. The task is to find the mean flow for each year.
+
+## 2. Set up a folder
+
+Make a new folder and put a **copy** of your data file in it. Keep nothing else there.
+
+## 3. Work out one answer yourself
+
+::: {.check}
+**You check.** Before the AI writes anything, find one answer you can trust. Work it out in a spreadsheet, or look up a published figure.
+
+For the practice file, the first ten flows add up to 33.7, so their mean is **3.37**.
+:::
+
+This is the most useful step on the page. Without it, you can only judge whether the result looks right.
+
+## 4. Ask for a plan
+
+Open your AI assistant, copy this in and fill in the gaps.
+
+::: {.prompt}
+```default
+Help me plan a small tool. Don't write any code yet.
+
+What I want to do:
+The file I have (column names, units, a few example rows):
+What the tool should show me:
+An answer I already know is right:
+
+Ask me about anything that isn't clear, one question at a time. Then give me a short plan in plain English, and list what you are assuming about dates, units and missing values.
+```
+:::
+
+::: {.check}
+**You check.** Read the assumptions. Are they true of your data? Correct any that aren't, and ask about anything you don't understand.
+:::
+
+## 5. Ask it to build
+
+When you agree with the plan, send this:
+
+::: {.prompt}
+```default
+Build the tool we planned as one HTML file that I can open by double-clicking.
+
+- Keep everything in that one file, with nothing to install and no internet connection needed.
+- Read my data file in the browser. Don't send it anywhere.
+- Show how many rows were read and how many were blank or unreadable.
+- Show units next to every number.
+- If a file is wrong, say what is wrong in plain English.
+- Leave out anything I haven't asked for.
+```
+:::
+
+What happens next depends on your assistant.
+
+::: {.panel-tabset}
+
+## It only chats
+
+*For example, Microsoft 365 Copilot Chat. It gives you code, and you save it.*
+
+1. Copy all the code it gives you. If it offers a file to download instead, save that in your folder and go to step 4.
+2. Open a plain text editor. On Windows, use Notepad. On a Mac, open TextEdit and choose **Format**, then **Make Plain Text**.
+3. Paste the code and save it in your folder as `my-tool.html`. In Notepad, set **Save as type** to **All files** first.
+4. Double-click the file. It opens in your web browser.
+
+If you see code instead of a tool, the file was probably saved as `my-tool.html.txt`. Save it again and check the name.
+
+## It can open my files
+
+*For example, Claude Code, or Copilot Code if your organisation has turned it on. It writes the file for you.*
+
+1. Open only the folder you made in step 2.
+2. Send the request above. It will create the file in your folder.
+3. It may ask permission before it does something. Read each request. Say no if it wants to delete files, work outside your folder or send data somewhere, unless you know why.
+4. Double-click the new file. It opens in your web browser.
+
+:::
+
+## 6. Check the result
+
+::: {.check}
+**You check.** Open your data file in the tool, then:
+
+1. Compare the result with the answer you worked out in step 3. For the practice file, ask the tool to show the mean of the first ten days.
+2. Compare the number of rows with your original file. The practice file has 1,095.
+3. Look at what happened to the blanks. They should be left out, not counted as zero.
+4. Try the wrong file on purpose. The tool should tell you, not show a number.
+:::
+
+If something is wrong, say what you did, what you expected and what you saw. Paste in any error message. If two fixes in a row don't work, go to [When the AI struggles](struggles.qmd).
+
+## 7. Leave yourself a note
+
+Save a short text file next to the tool. Say what it does, where the data came from, what you checked, what it can't do and which AI you used. You will need this in six months.
+
+You now have a working tool that only you use. If someone else asks for it, read [Before you share it](share.qmd).

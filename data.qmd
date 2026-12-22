@@ -1,0 +1,26 @@
+---
+title: "Is my data safe to use?"
+description: "Decide before you paste or upload anything. Text and files you give to an AI assistant are normally sent to the company that runs it."
+---
+
+Your organisation's rules come first. If you don't know them, ask your data protection or IT team which AI tools are approved, and for which data.
+
+| Your data | What to do |
+|---|---|
+| **Already public**, such as open data | Usually fine. Check the licence and record the source. |
+| **Internal**, such as drafts or unpublished results | Use only a tool your organisation has approved for it. |
+| **Shared under a licence or agreement** | Read the terms first. They may not allow it. |
+| **Personal, confidential or sensitive** | Stop and get advice. This includes interview notes, health details and the exact locations of protected species. |
+
+::: {.check}
+**You check.** Are you signed in with your work account or a personal one? The same product can treat your data differently in each.
+:::
+
+## Safer ways to work
+
+- **Use made-up data.** The AI often needs only your column names and a few invented rows to write the code.
+- **Work on a copy.** Keep the original somewhere the AI can't reach.
+- **Use a separate folder.** An AI that can open your files may read anything in the folder you give it, not only the file you mention.
+- **Never share passwords or access keys.** Don't paste them into a chat or save them in your project folder.
+
+Removing names isn't always enough. A job title, a place and a date can still identify someone.
