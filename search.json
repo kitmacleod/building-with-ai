@@ -1,0 +1,439 @@
+[
+  {
+    "objectID": "words.html",
+    "href": "words.html",
+    "title": "Words explained",
+    "section": "",
+    "text": "Agent\n\nAn AI assistant that can do things as well as talk, such as opening files and running code. Also called a coding agent.\n\nCommit\n\nA saved version of your project, with a note saying what changed.\n\nCSV\n\nA simple file for tables. Any spreadsheet program can open it.\n\nDependency or library\n\nCode written by someone else that your tool needs. Each one is something more to install and keep up to date.\n\nGitHub\n\nA website that stores projects and their history. See Do I need GitHub?\n\nHTML file\n\nA file that opens in a web browser. It can hold a whole small tool.\n\nLicence\n\nThe terms that say what other people may do with your code or data.\n\nModel\n\nThe AI behind an assistant. One product may offer several, and some are stronger than others.\n\nOpen source\n\nCode that anyone may read, use and change, under a licence.\n\nPrompt\n\nWhat you type to an AI assistant.\n\nREADME\n\nThe instructions that come with a project. People read it first.\n\nRepository\n\nA project folder with its history, often stored on GitHub. Also called a repo.\n\nScript\n\nA short program that does one job, often written in Python or R.\n\nSkill\n\nSaved instructions that an AI assistant can reuse.\n\nTerminal or command line\n\nA window where you type commands instead of clicking. You don’t need it for your first tool.\n\nTest\n\nA check that a tool gives the right answer. It can be a person comparing numbers, or code that does it automatically.",
+    "crumbs": [
+      "Get help",
+      "Words explained"
+    ]
+  },
+  {
+    "objectID": "share.html",
+    "href": "share.html",
+    "title": "Before you share it",
+    "section": "",
+    "text": "People you could name will use it.\n\nWrite instructions. Say what it does, how to use it, where the data came from and what it can’t do.\nKeep a history of changes, so you can go back when something breaks. GitHub is the usual way.\nSay who looks after it, and what happens when that person leaves.\nSay how AI was used. One sentence is enough.\n\n\nYou check. Ask a colleague to use it from your instructions alone, while you watch and say nothing. Then ask them to check one result their own way.",
+    "crumbs": [
+      "Make something",
+      "Before you share it"
+    ]
+  },
+  {
+    "objectID": "share.html#my-team",
+    "href": "share.html#my-team",
+    "title": "Before you share it",
+    "section": "",
+    "text": "People you could name will use it.\n\nWrite instructions. Say what it does, how to use it, where the data came from and what it can’t do.\nKeep a history of changes, so you can go back when something breaks. GitHub is the usual way.\nSay who looks after it, and what happens when that person leaves.\nSay how AI was used. One sentence is enough.\n\n\nYou check. Ask a colleague to use it from your instructions alone, while you watch and say nothing. Then ask them to check one result their own way.",
+    "crumbs": [
+      "Make something",
+      "Before you share it"
+    ]
+  },
+  {
+    "objectID": "share.html#the-public",
+    "href": "share.html#the-public",
+    "title": "Before you share it",
+    "section": "The public",
+    "text": "The public\nAnyone can open it or download it. Do everything for a team, and then the following.\nIf you are publishing code or data, for example with a paper:\n\nConfirm that you have the right to publish all of it, and choose a licence.\nLook for personal details, passwords and private file locations, including in older versions.\nRecord the exact version you used for the published results.\nAsk someone to repeat your main result on a different computer.\n\nIf you are putting a tool online, talk to a software engineer before launch. They will need to look at:\n\nsecurity, especially if people log in, upload files or type in information\nprivacy and data protection\naccessibility, so that disabled people can use it\nwhere it will run, what it will cost and who will fix it\n\n\nWhat to bring to an engineer\nOne page is enough: who it is for, what they need to do, what data it uses, what happens if it is wrong, and how many people might use it. Bring your working version too. It shows what you need better than a description, even if they rebuild it.\n\nYou check. If nobody has agreed to look after it, don’t launch it yet.",
+    "crumbs": [
+      "Make something",
+      "Before you share it"
+    ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Build a small tool with AI, and check that it works",
+    "section": "",
+    "text": "Make your first tool\nIt takes about 45 minutes. There is nothing to install.",
+    "crumbs": [
+      "Start here"
+    ]
+  },
+  {
+    "objectID": "index.html#who-will-use-it",
+    "href": "index.html#who-will-use-it",
+    "title": "Build a small tool with AI, and check that it works",
+    "section": "Who will use it?",
+    "text": "Who will use it?\nYour purpose decides how much care is needed. Your coding experience doesn’t.\n\n\nJust me\n\nA chart, or something that tidies a file. Check the answer and keep a note of what you did. Make your first tool.\n\nMy team\n\nPeople you could name. Add clear instructions, a history of changes and a colleague’s check. What to add for a team.\n\nThe public\n\nAnyone can open it or download it, including code published with a paper. Get it reviewed before release. What to add for the public.\n\n\n\nIf the purpose changes, come back and check again. Many tools start as “just me” and spread.\n\nGet advice before you build, whoever it is for, if:\n\nthe data is personal, confidential or shared with you under an agreement\na mistake could harm someone, cost money, or affect a public service or an important decision\n\nIs my data safe to use?",
+    "crumbs": [
+      "Start here"
+    ]
+  },
+  {
+    "objectID": "index.html#do-you-need-to-build-anything",
+    "href": "index.html#do-you-need-to-build-anything",
+    "title": "Build a small tool with AI, and check that it works",
+    "section": "Do you need to build anything?",
+    "text": "Do you need to build anything?\nOften not. If a spreadsheet, an existing tool or a colleague’s script already does the job, use that. Build when you repeat the same fiddly task, or when nothing available fits.",
+    "crumbs": [
+      "Start here"
+    ]
+  },
+  {
+    "objectID": "first-tool.html",
+    "href": "first-tool.html",
+    "title": "Make your first tool",
+    "section": "",
+    "text": "You need a computer, an AI assistant and one small data file. You don’t need to know how to code.",
+    "crumbs": [
+      "Make something",
+      "Make your first tool"
+    ]
+  },
+  {
+    "objectID": "first-tool.html#pick-a-small-task",
+    "href": "first-tool.html#pick-a-small-task",
+    "title": "Make your first tool",
+    "section": "1. Pick a small task",
+    "text": "1. Pick a small task\nChoose something with one file going in and one answer coming out. Check that your data is safe to use.\nNo task in mind? Use our practice file. It holds three years of made-up daily river flows, and some days are blank. The task is to find the mean flow for each year.",
+    "crumbs": [
+      "Make something",
+      "Make your first tool"
+    ]
+  },
+  {
+    "objectID": "first-tool.html#set-up-a-folder",
+    "href": "first-tool.html#set-up-a-folder",
+    "title": "Make your first tool",
+    "section": "2. Set up a folder",
+    "text": "2. Set up a folder\nMake a new folder and put a copy of your data file in it. Keep nothing else there.",
+    "crumbs": [
+      "Make something",
+      "Make your first tool"
+    ]
+  },
+  {
+    "objectID": "first-tool.html#work-out-one-answer-yourself",
+    "href": "first-tool.html#work-out-one-answer-yourself",
+    "title": "Make your first tool",
+    "section": "3. Work out one answer yourself",
+    "text": "3. Work out one answer yourself\n\nYou check. Before the AI writes anything, find one answer you can trust. Work it out in a spreadsheet, or look up a published figure.\nFor the practice file, the first ten flows add up to 33.7, so their mean is 3.37.\n\nThis is the most useful step on the page. Without it, you can only judge whether the result looks right.",
+    "crumbs": [
+      "Make something",
+      "Make your first tool"
+    ]
+  },
+  {
+    "objectID": "first-tool.html#ask-for-a-plan",
+    "href": "first-tool.html#ask-for-a-plan",
+    "title": "Make your first tool",
+    "section": "4. Ask for a plan",
+    "text": "4. Ask for a plan\nOpen your AI assistant, copy this in and fill in the gaps.\n\nHelp me plan a small tool. Don't write any code yet.\n\nWhat I want to do:\nThe file I have (column names, units, a few example rows):\nWhat the tool should show me:\nAn answer I already know is right:\n\nAsk me about anything that isn't clear, one question at a time. Then give me a short plan in plain English, and list what you are assuming about dates, units and missing values.\n\n\nYou check. Read the assumptions. Are they true of your data? Correct any that aren’t, and ask about anything you don’t understand.",
+    "crumbs": [
+      "Make something",
+      "Make your first tool"
+    ]
+  },
+  {
+    "objectID": "first-tool.html#ask-it-to-build",
+    "href": "first-tool.html#ask-it-to-build",
+    "title": "Make your first tool",
+    "section": "5. Ask it to build",
+    "text": "5. Ask it to build\nWhen you agree with the plan, send this:\n\nBuild the tool we planned as one HTML file that I can open by double-clicking.\n\n- Keep everything in that one file, with nothing to install and no internet connection needed.\n- Read my data file in the browser. Don't send it anywhere.\n- Show how many rows were read and how many were blank or unreadable.\n- Show units next to every number.\n- If a file is wrong, say what is wrong in plain English.\n- Leave out anything I haven't asked for.\n\nWhat happens next depends on your assistant.\n\nIt only chatsIt can open my files\n\n\nFor example, Microsoft 365 Copilot Chat. It gives you code, and you save it.\n\nCopy all the code it gives you. If it offers a file to download instead, save that in your folder and go to step 4.\nOpen a plain text editor. On Windows, use Notepad. On a Mac, open TextEdit and choose Format, then Make Plain Text.\nPaste the code and save it in your folder as my-tool.html. In Notepad, set Save as type to All files first.\nDouble-click the file. It opens in your web browser.\n\nIf you see code instead of a tool, the file was probably saved as my-tool.html.txt. Save it again and check the name.\n\n\nFor example, Claude Code, or Copilot Code if your organisation has turned it on. It writes the file for you.\n\nOpen only the folder you made in step 2.\nSend the request above. It will create the file in your folder.\nIt may ask permission before it does something. Read each request. Say no if it wants to delete files, work outside your folder or send data somewhere, unless you know why.\nDouble-click the new file. It opens in your web browser.",
+    "crumbs": [
+      "Make something",
+      "Make your first tool"
+    ]
+  },
+  {
+    "objectID": "first-tool.html#check-the-result",
+    "href": "first-tool.html#check-the-result",
+    "title": "Make your first tool",
+    "section": "6. Check the result",
+    "text": "6. Check the result\n\nYou check. Open your data file in the tool, then:\n\nCompare the result with the answer you worked out in step 3. For the practice file, ask the tool to show the mean of the first ten days.\nCompare the number of rows with your original file. The practice file has 1,095.\nLook at what happened to the blanks. They should be left out, not counted as zero.\nTry the wrong file on purpose. The tool should tell you, not show a number.\n\n\nIf something is wrong, say what you did, what you expected and what you saw. Paste in any error message. If two fixes in a row don’t work, go to When the AI struggles.",
+    "crumbs": [
+      "Make something",
+      "Make your first tool"
+    ]
+  },
+  {
+    "objectID": "first-tool.html#leave-yourself-a-note",
+    "href": "first-tool.html#leave-yourself-a-note",
+    "title": "Make your first tool",
+    "section": "7. Leave yourself a note",
+    "text": "7. Leave yourself a note\nSave a short text file next to the tool. Say what it does, where the data came from, what you checked, what it can’t do and which AI you used. You will need this in six months.\nYou now have a working tool that only you use. If someone else asks for it, read Before you share it.",
+    "crumbs": [
+      "Make something",
+      "Make your first tool"
+    ]
+  },
+  {
+    "objectID": "data.html",
+    "href": "data.html",
+    "title": "Is my data safe to use?",
+    "section": "",
+    "text": "Your organisation’s rules come first. If you don’t know them, ask your data protection or IT team which AI tools are approved, and for which data.",
+    "crumbs": [
+      "Make something",
+      "Is my data safe to use?"
+    ]
+  },
+  {
+    "objectID": "data.html#safer-ways-to-work",
+    "href": "data.html#safer-ways-to-work",
+    "title": "Is my data safe to use?",
+    "section": "Safer ways to work",
+    "text": "Safer ways to work\n\nUse made-up data. The AI often needs only your column names and a few invented rows to write the code.\nWork on a copy. Keep the original somewhere the AI can’t reach.\nUse a separate folder. An AI that can open your files may read anything in the folder you give it, not only the file you mention.\nNever share passwords or access keys. Don’t paste them into a chat or save them in your project folder.\n\nRemoving names isn’t always enough. A job title, a place and a date can still identify someone.",
+    "crumbs": [
+      "Make something",
+      "Is my data safe to use?"
+    ]
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About this guide",
+    "section": "",
+    "text": "This is a first draft. Kit Macleod set the direction, and Claude helped to plan, write and build it. It hasn’t yet been tested with readers. The timings are estimates, the prompts haven’t been compared across assistants, and the setup steps for chat assistants and GitHub need trying out on a fresh computer.\nAI products change quickly, so this guide avoids detailed instructions for any one of them.",
+    "crumbs": [
+      "About",
+      "About this guide"
+    ]
+  },
+  {
+    "objectID": "about.html#how-far-to-trust-it",
+    "href": "about.html#how-far-to-trust-it",
+    "title": "About this guide",
+    "section": "",
+    "text": "This is a first draft. Kit Macleod set the direction, and Claude helped to plan, write and build it. It hasn’t yet been tested with readers. The timings are estimates, the prompts haven’t been compared across assistants, and the setup steps for chat assistants and GitHub need trying out on a fresh computer.\nAI products change quickly, so this guide avoids detailed instructions for any one of them.",
+    "crumbs": [
+      "About",
+      "About this guide"
+    ]
+  },
+  {
+    "objectID": "about.html#tell-us-what-didnt-work",
+    "href": "about.html#tell-us-what-didnt-work",
+    "title": "About this guide",
+    "section": "Tell us what didn’t work",
+    "text": "Tell us what didn’t work\nOpen an issue on GitHub if you have an account. If not, tell the person who sent you here. The most useful thing to report is the step where you stopped.",
+    "crumbs": [
+      "About",
+      "About this guide"
+    ]
+  },
+  {
+    "objectID": "about.html#read-more",
+    "href": "about.html#read-more",
+    "title": "About this guide",
+    "section": "Read more",
+    "text": "Read more\n\nResponsible use of AI in research software, from the Software Sustainability Institute, covers the risks, testing and how to say you used AI.\nTen Simple Rules for AI-Assisted Coding in Science, by Eric Bridgeford and others, is for people writing scientific code that will be reused.\nThe new rules of context engineering, from Anthropic, explains why newer AI needs shorter instructions. It is written for developers.\n\nThe typeface is Atkinson Hyperlegible Next, designed to be easy to read.",
+    "crumbs": [
+      "About",
+      "About this guide"
+    ]
+  },
+  {
+    "objectID": "changes.html",
+    "href": "changes.html",
+    "title": "What has changed",
+    "section": "",
+    "text": "First public draft, based on a design document and a critical review from the point of view of someone who doesn’t write software.\nClearer\n\nReplaced the three numbered tiers with one question: who will use it? The answers are “just me”, “my team” and “the public”. Only the last one is public, so they no longer overlap.\nMade the risk of harm and sensitive data a separate warning, because they matter whoever the tool is for.\nRewrote the introduction to say who the guide is for, what they will get and where to start.\nExplained technical words, or took them out, and added a list of words explained.\n\nEasier to start\n\nThe first tool is now one file that opens in a web browser, so there is nothing to install.\nAdded practice data with a known answer, and a finished example to try.\nAdded separate steps for assistants that only chat and those that can open files.\nShortened the four checklists and turned them into prompts to copy.\nMarked everything the reader must check themselves in yellow.\n\nRemoved\n\nNews about individual AI products, which dates quickly and distracts from the task.\n\nStill to do\n\nTest with three to five researchers from different fields.\nTry the prompts on Microsoft 365 Copilot Chat and one stronger assistant.\nTry the setup steps on a fresh Windows computer and a fresh Mac.\nAdd an example from another field.\nChoose a licence for this guide.",
+    "crumbs": [
+      "About",
+      "What has changed"
+    ]
+  },
+  {
+    "objectID": "changes.html#december-2026",
+    "href": "changes.html#december-2026",
+    "title": "What has changed",
+    "section": "",
+    "text": "First public draft, based on a design document and a critical review from the point of view of someone who doesn’t write software.\nClearer\n\nReplaced the three numbered tiers with one question: who will use it? The answers are “just me”, “my team” and “the public”. Only the last one is public, so they no longer overlap.\nMade the risk of harm and sensitive data a separate warning, because they matter whoever the tool is for.\nRewrote the introduction to say who the guide is for, what they will get and where to start.\nExplained technical words, or took them out, and added a list of words explained.\n\nEasier to start\n\nThe first tool is now one file that opens in a web browser, so there is nothing to install.\nAdded practice data with a known answer, and a finished example to try.\nAdded separate steps for assistants that only chat and those that can open files.\nShortened the four checklists and turned them into prompts to copy.\nMarked everything the reader must check themselves in yellow.\n\nRemoved\n\nNews about individual AI products, which dates quickly and distracts from the task.\n\nStill to do\n\nTest with three to five researchers from different fields.\nTry the prompts on Microsoft 365 Copilot Chat and one stronger assistant.\nTry the setup steps on a fresh Windows computer and a fresh Mac.\nAdd an example from another field.\nChoose a licence for this guide.",
+    "crumbs": [
+      "About",
+      "What has changed"
+    ]
+  },
+  {
+    "objectID": "example.html",
+    "href": "example.html",
+    "title": "See a finished example",
+    "section": "",
+    "text": "It reads daily river flows and gives the mean for each year. The data is made up, and 43 of the 1,095 days are blank.",
+    "crumbs": [
+      "Make something",
+      "See a finished example"
+    ]
+  },
+  {
+    "objectID": "example.html#what-went-wrong",
+    "href": "example.html#what-went-wrong",
+    "title": "See a finished example",
+    "section": "What went wrong",
+    "text": "What went wrong\nA gauge failed for most of a wet spell in early 2022, leaving 40 blank days that year. If the code reads each blank as zero, the mean falls from 5.28 to 4.70 m³/s, about 11% too low.\nNothing crashes. There is no error message, and 4.70 is a perfectly reasonable river flow. You would find it only by asking what happened to the blanks, or by comparing with an answer you already trust.\nThe correct figure has a limit too. The missing days were probably wetter than average, so 5.28 may still be lower than the true mean. Deciding whether that matters takes knowledge of rivers, not code.",
+    "crumbs": [
+      "Make something",
+      "See a finished example"
+    ]
+  },
+  {
+    "objectID": "example.html#take-a-copy",
+    "href": "example.html#take-a-copy",
+    "title": "See a finished example",
+    "section": "Take a copy",
+    "text": "Take a copy\n\nDownload the tool, then double-click it. It works without an internet connection.\nDownload the practice data.\n\nYour own file will work if it has columns named date (like 2021-01-31) and flow_m3s. The tool reads it in your browser and doesn’t send it anywhere.\nClaude wrote this example. Its yearly figures were tested against a separate calculation.",
+    "crumbs": [
+      "Make something",
+      "See a finished example"
+    ]
+  },
+  {
+    "objectID": "github.html",
+    "href": "github.html",
+    "title": "Do I need GitHub?",
+    "section": "",
+    "text": "GitHub is a website that stores your project and every saved version of it. Use it when:\nUntil then, dated copies of your folder are fine.",
+    "crumbs": [
+      "Get help",
+      "Do I need GitHub?"
+    ]
+  },
+  {
+    "objectID": "github.html#three-words-to-know",
+    "href": "github.html#three-words-to-know",
+    "title": "Do I need GitHub?",
+    "section": "Three words to know",
+    "text": "Three words to know\n\nRepository: your project folder, with its history.\nCommit: a saved version, with a short note saying what changed.\nPush: send your saved versions to GitHub.",
+    "crumbs": [
+      "Get help",
+      "Do I need GitHub?"
+    ]
+  },
+  {
+    "objectID": "github.html#set-it-up",
+    "href": "github.html#set-it-up",
+    "title": "Do I need GitHub?",
+    "section": "Set it up",
+    "text": "Set it up\nAbout 40 minutes, once. Ask first whether your organisation has its own GitHub area you should use.\n\nCreate an account at github.com and turn on two-factor authentication. This asks for a code as well as your password.\nInstall GitHub Desktop and sign in. It gives you buttons instead of typed commands.\nChoose File, then New repository. Give it a name and create it.\nChoose Publish repository. Keep Keep this code private ticked.\nCopy your tool and your note into the new folder. Leave the data out unless you are sure it can be stored there.",
+    "crumbs": [
+      "Get help",
+      "Do I need GitHub?"
+    ]
+  },
+  {
+    "objectID": "github.html#each-time-you-reach-something-that-works",
+    "href": "github.html#each-time-you-reach-something-that-works",
+    "title": "Do I need GitHub?",
+    "section": "Each time you reach something that works",
+    "text": "Each time you reach something that works\n\nOpen GitHub Desktop. It lists what has changed.\nWrite a few words about the change, and commit.\nPush.\n\n\nYou check. Look down the list of changed files before every commit. Is there any data, password or file you didn’t expect?\n\n\nIf you push a password or access key by mistake, cancel it straight away with whoever issued it. Deleting the file isn’t enough, because the old version stays in the history. If it was personal data, tell your data protection team.\n\nMaking a repository public also shows its whole history. Read Before you share it first.",
+    "crumbs": [
+      "Get help",
+      "Do I need GitHub?"
+    ]
+  },
+  {
+    "objectID": "prompts.html",
+    "href": "prompts.html",
+    "title": "Prompts to copy",
+    "section": "",
+    "text": "They do most good with a basic or free assistant. A stronger one may do some of this without being asked, but it can’t do the yellow parts.",
+    "crumbs": [
+      "Get help",
+      "Prompts to copy"
+    ]
+  },
+  {
+    "objectID": "prompts.html#plan",
+    "href": "prompts.html#plan",
+    "title": "Prompts to copy",
+    "section": "Plan",
+    "text": "Plan\nBefore any code is written.\n\nHelp me plan a small tool. Don't write any code yet.\n\nWhat I want to do:\nThe file I have (column names, units, a few example rows):\nWhat the tool should show me:\nAn answer I already know is right:\n\nAsk me about anything that isn't clear, one question at a time. Then give me a short plan in plain English, and list what you are assuming about dates, units and missing values.\n\n\nYou check. Are the assumptions true of your data?",
+    "crumbs": [
+      "Get help",
+      "Prompts to copy"
+    ]
+  },
+  {
+    "objectID": "prompts.html#review",
+    "href": "prompts.html#review",
+    "title": "Prompts to copy",
+    "section": "Review",
+    "text": "Review\nWhen you have code. Start a new chat, so the AI looks at it afresh.\n\nReview this code. I am a researcher, not a programmer. Don't change anything yet.\n\nWhat it is meant to do:\nThe data it uses:\n\n1. Explain in plain English what it really does, step by step.\n2. Tell me where that differs from what it is meant to do.\n3. Look for mistakes that would give a wrong answer without an error: units, dates, blanks, duplicates and lost rows.\n4. Look for passwords, personal data, and anything that deletes or sends files.\n\nList what you find, most serious first, and tell me how I can confirm each one. Say what you couldn't check. If you find nothing serious, say so.\n\n\nYou check. Confirm the most serious problem yourself before you accept a fix. AI reviews can miss real problems and report false ones.",
+    "crumbs": [
+      "Get help",
+      "Prompts to copy"
+    ]
+  },
+  {
+    "objectID": "prompts.html#test",
+    "href": "prompts.html#test",
+    "title": "Prompts to copy",
+    "section": "Test",
+    "text": "Test\nWhen you have a result.\n\nHelp me test whether this result is right. Assume there may be a mistake.\n\nWhat I calculated:\nThe result:\nA value I already know or can look up:\n\n1. Suggest three checks I can do without relying on this code.\n2. Count the rows at the start, after each step and at the end, and explain any change.\n3. Try a blank value, a very large value and an empty file.\n4. Tell me clearly what you ran and what you only expect to be true.\n\nIf you can't run code here, tell me what to do instead.\n\n\nYou check. Do at least one of the checks outside the AI. Do the size, direction and pattern make sense in your field?",
+    "crumbs": [
+      "Get help",
+      "Prompts to copy"
+    ]
+  },
+  {
+    "objectID": "prompts.html#get-ready-to-share",
+    "href": "prompts.html#get-ready-to-share",
+    "title": "Prompts to copy",
+    "section": "Get ready to share",
+    "text": "Get ready to share\nBefore anyone else uses it.\n\nHelp me get this ready to share with:\n\n1. Write one page of instructions: what it does, how to use it, where the data came from, what it can't do and who to contact.\n2. List every file I would be sharing. Point out any data, passwords or personal details.\n3. Tell me how to test it on a computer that has never run it.\n4. Draft one sentence on how AI was used, for me to correct.\n5. Tell me what an expert should look at first.\n\nDon't publish, upload or send anything.\n\n\nYou check. Do you have the right to share the data and the code? See Before you share it.",
+    "crumbs": [
+      "Get help",
+      "Prompts to copy"
+    ]
+  },
+  {
+    "objectID": "struggles.html",
+    "href": "struggles.html",
+    "title": "When the AI struggles",
+    "section": "",
+    "text": "It repeats a fix that has already failed.\nIt forgets something you agreed earlier.\nIt changes parts you didn’t ask it to touch.\nIt says “this now works” without having run anything.",
+    "crumbs": [
+      "Get help",
+      "When the AI struggles"
+    ]
+  },
+  {
+    "objectID": "struggles.html#signs-of-trouble",
+    "href": "struggles.html#signs-of-trouble",
+    "title": "When the AI struggles",
+    "section": "",
+    "text": "It repeats a fix that has already failed.\nIt forgets something you agreed earlier.\nIt changes parts you didn’t ask it to touch.\nIt says “this now works” without having run anything.",
+    "crumbs": [
+      "Get help",
+      "When the AI struggles"
+    ]
+  },
+  {
+    "objectID": "struggles.html#what-to-do",
+    "href": "struggles.html#what-to-do",
+    "title": "When the AI struggles",
+    "section": "What to do",
+    "text": "What to do\n\nStop asking for fixes. Go back to the last version that worked.\nStart a new chat. Paste in that version and three lines: what it should do, what it does instead and what you have tried.\nAsk for the cause first. “Explain what you think is wrong. Don’t change anything yet.”\nTake one small step at a time, and check each one before the next.\n\nIf that fails twice, make the task smaller, try a different assistant or ask a person. The task may simply be too hard for that assistant.",
+    "crumbs": [
+      "Get help",
+      "When the AI struggles"
+    ]
+  },
+  {
+    "objectID": "struggles.html#how-much-help-to-give",
+    "href": "struggles.html#how-much-help-to-give",
+    "title": "When the AI struggles",
+    "section": "How much help to give",
+    "text": "How much help to give\n\n\n\n\nA stronger assistant\nA basic assistant\n\n\n\n\nAsking\nGive the goal and what “finished” means\nAsk for one small step\n\n\nPlanning\nAsk for a plan and review it\nUse the Plan prompt\n\n\nBackground\nPoint it to your files\nPaste in the relevant part and an example\n\n\nChecking\nAsk it to test, then check the main results\nCheck after every step\n\n\n\n\nYou check. With any assistant, however good, compare the result with something you already know.",
+    "crumbs": [
+      "Get help",
+      "When the AI struggles"
+    ]
+  },
+  {
+    "objectID": "struggles.html#saving-instructions-for-next-time",
+    "href": "struggles.html#saving-instructions-for-next-time",
+    "title": "When the AI struggles",
+    "section": "Saving instructions for next time",
+    "text": "Saving instructions for next time\nMany assistants let you save instructions that they will reuse. These are sometimes called skills. You don’t need any to begin with.\nAdd one when the AI keeps getting the same thing wrong about your work, such as your units, site names or the code you use for missing data. Skip general advice like “write good code”. Newer assistants need it less, and long instructions can get in the way.",
+    "crumbs": [
+      "Get help",
+      "When the AI struggles"
+    ]
+  }
+]
