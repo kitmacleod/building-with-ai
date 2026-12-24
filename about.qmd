@@ -13,6 +13,10 @@ AI products change quickly, so this guide avoids detailed instructions for any o
 
 [Open an issue on GitHub](https://github.com/kitmacleod/building-with-ai/issues) if you have an account. If not, tell the person who sent you here. The most useful thing to report is the step where you stopped.
 
+## How we count visits
+
+This site uses [GoatCounter](https://www.goatcounter.com/help/privacy) to see which pages are read. It counts page views and records the page that linked here, plus your browser, operating system, language, screen width and rough location, such as your country. It doesn't use cookies or store your IP address (the number that identifies your internet connection). The example tool isn't counted, and your data in it isn't sent anywhere.
+
 ## Read more
 
 - [Responsible use of AI in research software](https://www.software.ac.uk/guide/responsible-use-ai-research-software), from the Software Sustainability Institute, covers the risks, testing and how to say you used AI.
