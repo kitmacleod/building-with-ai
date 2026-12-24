@@ -69,4 +69,6 @@ format:
     code-copy: true
     code-overflow: wrap
     anchor-sections: true
-    include-after-body: assets/theme-sync.html
+    include-after-body:
+      - assets/theme-sync.html
+      - assets/goatcounter.html
