@@ -1,3 +1,7 @@
+## 24 December 2026
+
+- The site now counts visits with GoatCounter, without cookies. [About this guide](about.qmd#how-we-count-visits) explains what is recorded.
+
 ## 0.1 (22 December 2026)
 
 First public draft, based on a design document and a critical review from the point of view of someone who doesn't write software.

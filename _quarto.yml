@@ -54,6 +54,7 @@ website:
             text: What has changed
   page-footer:
     left: "Draft 0.1. Not yet tested with readers."
+    center: "We count visits, without cookies. [How we count](about.qmd#how-we-count-visits)"
     right: "[Suggest a change](https://github.com/kitmacleod/building-with-ai/issues)"
 
 format:
@@ -69,4 +70,6 @@ format:
     code-copy: true
     code-overflow: wrap
     anchor-sections: true
-    include-after-body: assets/theme-sync.html
+    include-after-body:
+      - assets/theme-sync.html
+      - assets/goatcounter.html
