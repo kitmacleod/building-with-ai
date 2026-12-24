@@ -217,6 +217,17 @@
     ]
   },
   {
+    "objectID": "about.html#how-we-count-visits",
+    "href": "about.html#how-we-count-visits",
+    "title": "About this guide",
+    "section": "How we count visits",
+    "text": "How we count visits\nThis site uses GoatCounter to see which pages are read. It counts page views and records the page that linked here, plus your browser, operating system, language, screen width and rough location, such as your country. It doesn’t use cookies or store your IP address (the number that identifies your internet connection). The example tool isn’t counted, and your data in it isn’t sent anywhere.",
+    "crumbs": [
+      "About",
+      "About this guide"
+    ]
+  },
+  {
     "objectID": "about.html#read-more",
     "href": "about.html#read-more",
     "title": "About this guide",
@@ -232,7 +243,7 @@
     "href": "changes.html",
     "title": "What has changed",
     "section": "",
-    "text": "First public draft, based on a design document and a critical review from the point of view of someone who doesn’t write software.\nClearer\n\nReplaced the three numbered tiers with one question: who will use it? The answers are “just me”, “my team” and “the public”. Only the last one is public, so they no longer overlap.\nMade the risk of harm and sensitive data a separate warning, because they matter whoever the tool is for.\nRewrote the introduction to say who the guide is for, what they will get and where to start.\nExplained technical words, or took them out, and added a list of words explained.\n\nEasier to start\n\nThe first tool is now one file that opens in a web browser, so there is nothing to install.\nAdded practice data with a known answer, and a finished example to try.\nAdded separate steps for assistants that only chat and those that can open files.\nShortened the four checklists and turned them into prompts to copy.\nMarked everything the reader must check themselves in yellow.\n\nRemoved\n\nNews about individual AI products, which dates quickly and distracts from the task.\n\nStill to do\n\nTest with three to five researchers from different fields.\nTry the prompts on Microsoft 365 Copilot Chat and one stronger assistant.\nTry the setup steps on a fresh Windows computer and a fresh Mac.\nAdd an example from another field.\nChoose a licence for this guide.",
+    "text": "The site now counts visits with GoatCounter, without cookies. About this guide explains what is recorded.",
     "crumbs": [
       "About",
       "What has changed"
@@ -243,7 +254,18 @@
     "href": "changes.html#december-2026",
     "title": "What has changed",
     "section": "",
-    "text": "First public draft, based on a design document and a critical review from the point of view of someone who doesn’t write software.\nClearer\n\nReplaced the three numbered tiers with one question: who will use it? The answers are “just me”, “my team” and “the public”. Only the last one is public, so they no longer overlap.\nMade the risk of harm and sensitive data a separate warning, because they matter whoever the tool is for.\nRewrote the introduction to say who the guide is for, what they will get and where to start.\nExplained technical words, or took them out, and added a list of words explained.\n\nEasier to start\n\nThe first tool is now one file that opens in a web browser, so there is nothing to install.\nAdded practice data with a known answer, and a finished example to try.\nAdded separate steps for assistants that only chat and those that can open files.\nShortened the four checklists and turned them into prompts to copy.\nMarked everything the reader must check themselves in yellow.\n\nRemoved\n\nNews about individual AI products, which dates quickly and distracts from the task.\n\nStill to do\n\nTest with three to five researchers from different fields.\nTry the prompts on Microsoft 365 Copilot Chat and one stronger assistant.\nTry the setup steps on a fresh Windows computer and a fresh Mac.\nAdd an example from another field.\nChoose a licence for this guide.",
+    "text": "The site now counts visits with GoatCounter, without cookies. About this guide explains what is recorded.",
+    "crumbs": [
+      "About",
+      "What has changed"
+    ]
+  },
+  {
+    "objectID": "changes.html#december-2026-1",
+    "href": "changes.html#december-2026-1",
+    "title": "What has changed",
+    "section": "0.1 (22 December 2026)",
+    "text": "0.1 (22 December 2026)\nFirst public draft, based on a design document and a critical review from the point of view of someone who doesn’t write software.\nClearer\n\nReplaced the three numbered tiers with one question: who will use it? The answers are “just me”, “my team” and “the public”. Only the last one is public, so they no longer overlap.\nMade the risk of harm and sensitive data a separate warning, because they matter whoever the tool is for.\nRewrote the introduction to say who the guide is for, what they will get and where to start.\nExplained technical words, or took them out, and added a list of words explained.\n\nEasier to start\n\nThe first tool is now one file that opens in a web browser, so there is nothing to install.\nAdded practice data with a known answer, and a finished example to try.\nAdded separate steps for assistants that only chat and those that can open files.\nShortened the four checklists and turned them into prompts to copy.\nMarked everything the reader must check themselves in yellow.\n\nRemoved\n\nNews about individual AI products, which dates quickly and distracts from the task.\n\nStill to do\n\nTest with three to five researchers from different fields.\nTry the prompts on Microsoft 365 Copilot Chat and one stronger assistant.\nTry the setup steps on a fresh Windows computer and a fresh Mac.\nAdd an example from another field.\nChoose a licence for this guide.",
     "crumbs": [
       "About",
       "What has changed"
