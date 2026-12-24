@@ -1,6 +1,7 @@
 ---
 title: "Is my data safe to use?"
 description: "Decide before you paste or upload anything. Text and files you give to an AI assistant are normally sent to the company that runs it."
+description-meta: "Which research data is safe to give to an AI assistant, and what to do with the rest. Decide before you paste or upload anything."
 ---
 
 Your organisation's rules come first. If you don't know them, ask your data protection or IT team which AI tools are approved, and for which data.

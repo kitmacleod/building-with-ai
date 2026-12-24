@@ -1,6 +1,8 @@
 ---
 title: "Before you share it"
 description: "Once other people use your tool, they rely on checks they can't see. Do these first."
+pagetitle: "Checks before you share a tool built with AI"
+description-meta: "What to check before other people use a tool you built with AI, from a small team upwards."
 ---
 
 ## My team

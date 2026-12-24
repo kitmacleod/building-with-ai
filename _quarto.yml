@@ -12,6 +12,10 @@ website:
   title: "Building with AI"
   description: "A guide for researchers who want to build small tools with AI and check that they work."
   site-url: https://kitmacleod.github.io/building-with-ai
+  open-graph: true
+  twitter-card: true
+  image: assets/social.png
+  image-alt: "The first page of the guide Building with AI, headed Build a small tool with AI, and check that it works."
   repo-url: https://github.com/kitmacleod/building-with-ai
   favicon: assets/favicon.svg
   page-navigation: true
@@ -54,6 +58,7 @@ website:
 
 format:
   html:
+    canonical-url: true
     lang: en-GB
     respect-user-color-scheme: true
     theme:

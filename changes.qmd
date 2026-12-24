@@ -1,6 +1,7 @@
 ---
 title: "What has changed"
 description: "The newest changes come first."
+description-meta: "What has changed in the guide Building with AI, with the newest changes first."
 ---
 
 {{< include CHANGELOG.md >}}

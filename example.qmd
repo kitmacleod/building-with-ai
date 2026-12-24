@@ -1,6 +1,8 @@
 ---
 title: "See a finished example"
 description: "This tool does the practice task from Make your first tool. It also shows how a believable answer can be wrong."
+pagetitle: "Example of a small tool built with AI"
+description-meta: "Try a finished tool built with AI that turns daily river flows into yearly means, and see how a believable answer can be wrong."
 ---
 
 It reads daily river flows and gives the mean for each year. The data is made up, and 43 of the 1,095 days are blank.

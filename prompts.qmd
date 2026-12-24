@@ -1,6 +1,7 @@
 ---
 title: "Prompts to copy"
 description: "Four requests that work in any AI assistant. Copy one, fill in the gaps and send it."
+pagetitle: "Prompts to copy for building a tool with AI"
 ---
 
 They do most good with a basic or free assistant. A stronger one may do some of this without being asked, but it can't do the yellow parts.

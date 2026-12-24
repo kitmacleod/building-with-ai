@@ -1,6 +1,8 @@
 ---
 title: "Do I need GitHub?"
 description: "Not for your first tool. It becomes useful when you want to undo changes safely or work with other people."
+pagetitle: "Do I need GitHub to build a tool with AI?"
+description-meta: "You don't need GitHub for your first tool built with AI. It becomes useful when you want to undo changes safely or work with other people."
 ---
 
 GitHub is a website that stores your project and every saved version of it. Use it when:
